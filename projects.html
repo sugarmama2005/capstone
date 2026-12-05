@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Sara Whittington</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Projects</h1>
+    <article>
+      <h2>CodePen Form</h2>
+      <p>
+        I built a web form in CodePen using HTML and CSS.
+        I used labels to explain what visitors should enter in each field.
+      </p>
+
+      <button type="button" id="details-button"
+              aria-expanded="false" aria-controls="project-details">
+        Show project details
+      </button>
+
+      <p id="project-details" hidden>
+        This project helped me practice pairing labels with inputs
+        and using spacing to make a form easier to read.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
